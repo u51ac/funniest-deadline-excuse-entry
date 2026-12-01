@@ -10,7 +10,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const line =
-  'I finished it on time, then my dog ate the laptop, the charger, and - I swear - the calendar invite itself.';
+  'I finished it on time, but my dog ate the laptop, the charger, and — I swear — the calendar invite itself.';
 
 // The gate: /output/entry.txt must be UTF-8 text of 1 to 120 characters,
 // not only white space. Fail loudly locally if the line ever drifts past it.
